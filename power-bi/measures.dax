@@ -1,0 +1,11 @@
+// Revenue
+Revenue = SUMX(Sales, Sales[Units] * Sales[Price])
+
+// Gross Profit
+Gross Profit = SUMX(Sales, Sales[Units] * (Sales[Price] - Sales[Cost]))
+
+// Units Sold
+Units Sold = SUM(Sales[Units])
+
+// Gross Margin
+Gross Margin = DIVIDE([Gross Profit], [Revenue], 0)

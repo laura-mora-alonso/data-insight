@@ -15,3 +15,5 @@ jobs:
           python-version: '3.12'
       - run: npm test
       - run: python analysis.py --region Centro
+
+      - run: python power-bi/validate_project.py

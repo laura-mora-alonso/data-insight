@@ -1,0 +1,13 @@
+{
+  "name": "DataInsight",
+  "dataColors": [
+    "#176B70",
+    "#557A9F",
+    "#A8E3D8",
+    "#F0B35B",
+    "#784F9E"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#15263E",
+  "tableAccent": "#176B70"
+}
